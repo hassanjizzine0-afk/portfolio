@@ -59,7 +59,11 @@
 
 👉 **[Посмотреть код на GitHub](https://github.com/hassanjizzine0-afk/delta-robot-control)**
 
-<img width="300" alt="Параллельный робот" src="https://github.com/user-attachments/assets/91b4216f-01c6-4b8b-a779-fcea22c47849" /> <img width="300" alt="Конструкция" src="https://github.com/user-attachments/assets/9319ec9b-1e6d-435e-8bbe-40a2e96b5ca5" />
+<img width="300" src="https://github.com/user-attachments/assets/91b4216f-01c6-4b8b-a779-fcea22c47849" />
+<img width="300" height="500" alt="2YcCKn5R" src="https://github.com/user-attachments/assets/51a64739-a0cf-4e95-a656-8642bbcc2409" />
+<img width="300" height="500" alt="liElIqH-" src="https://github.com/user-attachments/assets/6911cf2c-9cad-48df-b292-6b80d044488c" />
+
+
 
 *Слева: общий вид робота. Справа: конструкция манипулятора.*
 
@@ -104,6 +108,12 @@
 
 ---
 
+### 🎥 Демонстрация
+---
+https://github.com/user-attachments/assets/3a27f3d7-9996-4fc0-b06d-4b516defee06
+
+---
+
 ## 4. SLAM с RPLIDAR A1 и Hector SLAM
 
 **Тип:** Исследовательский проект  
@@ -125,6 +135,14 @@
 
 ### 🚀 В планах
 Интеграция IMU (MPU6050) для стабилизации сканов и добавление loop closure (замыкания петель).
+
+
+---
+### 🎥 Демонстрация
+
+
+https://github.com/user-attachments/assets/46e2dc98-79e8-42c5-923e-9e6768f43c3b
+
 
 ---
 
