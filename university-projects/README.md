@@ -91,6 +91,7 @@
 👉 **[Посмотреть код на GitHub](https://github.com/hassanjizzine0-afk/2_wheeled_robot_ros1)**
 
 <img width="400" alt="День открытых дверей" src="https://github.com/user-attachments/assets/445f8111-01e4-4adf-8229-28218d3425c2" />
+<img width="400" height="440" alt="image" src="https://github.com/user-attachments/assets/96b9e04f-497b-42a0-94cc-6b63f6d2d6b1" />
 
 *Демонстрация проекта на Дне открытых дверей в МГТУ им. Н.Э. Баумана.*
 
