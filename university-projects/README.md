@@ -25,7 +25,7 @@
 **🔥 Флагманский проект (База для научной работы)**  
 **Статус:** 🔧 Активная разработка
 
-👉 **[Посмотреть код на GitHub](https://github.com/hassanjizzine0-afk/RL-Nav-Pipeline)**
+👉 **[Репозиторий проекта](https://github.com/hassanjizzine0-afk/RL-Nav-Pipeline)**
 
 ### 💡 Суть проекта
 Разработка полного пайплайна для обучения автономного мобильного робота (AMR) навигации в симуляторе. В отличие от классических алгоритмов SLAM, здесь робот учится избегать препятствий и достигать цели **методом проб и ошибок** (Deep Reinforcement Learning), используя данные лидара.
@@ -57,7 +57,7 @@
 **Команда:** 3 человека (Моя роль: интеграция ПО)  
 **Статус:** ✅ Завершён
 
-👉 **[Посмотреть код на GitHub](https://github.com/hassanjizzine0-afk/delta-robot-control)**
+👉 **[Репозиторий проекта](https://github.com/hassanjizzine0-afk/delta-robot-control)**
 
 <img width="300" src="https://github.com/user-attachments/assets/91b4216f-01c6-4b8b-a779-fcea22c47849" />
 <img width="300" height="500" alt="2YcCKn5R" src="https://github.com/user-attachments/assets/51a64739-a0cf-4e95-a656-8642bbcc2409" />
@@ -88,7 +88,7 @@
 **Тип:** Учебно-исследовательский проект  
 **Статус:** ✅ Завершён
 
-👉 **[Посмотреть код на GitHub](https://github.com/hassanjizzine0-afk/2_wheeled_robot_ros1)**
+👉 **[Репозиторий проекта](https://github.com/hassanjizzine0-afk/2_wheeled_robot_ros1)**
 
 <img width="400" alt="День открытых дверей" src="https://github.com/user-attachments/assets/445f8111-01e4-4adf-8229-28218d3425c2" />
 <img width="400" height="440" alt="image" src="https://github.com/user-attachments/assets/96b9e04f-497b-42a0-94cc-6b63f6d2d6b1" />
@@ -120,7 +120,7 @@ https://github.com/user-attachments/assets/3a27f3d7-9996-4fc0-b06d-4b516defee06
 **Тип:** Исследовательский проект  
 **Статус:** ✅ Основная система работает
 
-👉 **[Посмотреть код на GitHub](https://github.com/hassanjizzine0-afk/hector_slam)**
+👉 **[Репозиторий проекта](https://github.com/hassanjizzine0-afk/hector_slam)**
 
 <img width="750" alt="Карта коридора" src="https://github.com/user-attachments/assets/5ec3051a-c9ab-465d-8567-db418f954d76" />
 
