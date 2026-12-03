@@ -44,6 +44,7 @@
 | ROS 1 / ROS 2 | ✅ |
 | SLAM (SLAM Toolbox, Hector SLAM, GMapping) | ✅ |
 | Gazebo | ✅ |
+| Обучение с подкреплением (RL) | ✅ |
 | ПЛК (Ladder, WPLSoft, TIA Portal) | ✅ |
 | Modbus, Profinet, OPC UA | ✅ |
 | C++ | ✅ |
